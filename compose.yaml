@@ -6,7 +6,7 @@ services:
     restart: always
     environment:
       MYSQL_ROOT_PASSWORD: root
-      MYSQL_DATABASE: spacemember
+      MYSQL_DATABASE: espace_member
       MYSQL_USER: dev
       MYSQL_PASSWORD: superpower
     ports:
