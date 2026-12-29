@@ -20,3 +20,18 @@ VALUES
 ('2026-12-23 16:20:00', '2026-12-24 09:00:00', 5);
 
 UPDATE users SET password = '$2y$12$tEsXUV9hhGSJURbr3G0yXuSggKV.qNn3/GBlXHAdEBTud7e.qc2Au';
+
+INSERT INTO formateur (name)
+VALUES
+('Ahmed Alami'),
+('Sara Bennani'),
+('Youssef Idrissi');
+
+INSERT INTO formation (name, DESCRIPTION, user_id, formateur_id)
+VALUES
+('Développement web', 'HTML, CSS, JavaScript et SQL', 1, 1),
+('Développement web', 'HTML, CSS, JavaScript et SQL', 2, 1),
+('Design graphique', 'Photoshop et Figma', 3, 2),
+('Développement web', 'HTML, CSS, JavaScript et SQL', 4, 1),
+('Data', 'Analyse de données avec SQL et Python', 5, 3),
+('Design graphique', 'Photoshop et Figma', 6, 2);
